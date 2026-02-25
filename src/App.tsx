@@ -1,5 +1,5 @@
-import React, { useState } from "react";
 import { BrowserRouter, Link, NavLink, Route, Routes } from "react-router-dom";
+import { useState } from "react";
 import Home from "./pages/Home";
 import Menu from "./pages/Menu";
 import Location from "./pages/Location";

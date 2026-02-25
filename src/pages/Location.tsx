@@ -1,4 +1,3 @@
-import React from "react";
 export default function Location() {
   const address = "基隆市七堵區南興路4號1樓";
   const mapLink =
